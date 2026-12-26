@@ -1,0 +1,19 @@
+# Legt zu jeder neuen version.json das passende Release an. GitHub zaehlt dort die Downloads.
+name: Release
+on:
+  push:
+    branches: [main]
+    paths: [version.json]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          NAME=$(jq -r .name version.json)
+          echo "$(jq -r .sha256 version.json)  FotoTagLog.apk" | sha256sum -c
+          jq -r .notes version.json > /tmp/notes.md
+          gh release create "v$NAME" FotoTagLog.apk --title "FotoTagLog $NAME" --notes-file /tmp/notes.md --latest
