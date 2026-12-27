@@ -13,7 +13,7 @@
 ## Funktionen
 
 - **Track aufzeichnen:** läuft tagelang im Hintergrund und startet nach einem Neustart des Handys von selbst wieder. Pro Tag entsteht eine GPX-Datei.
-- **Drei Modi:** Foto (alle 60 s, am sparsamsten), Wandern (alle 25 m, spätestens nach 60 s) und Sport (alle 2 s). Zeit- und Entfernungsabstände sind je Modus einstellbar.
+- **Vier Modi:** Foto (alle 60 s, am sparsamsten), Wandern (alle 25 m, spätestens nach 60 s), Sport (alle 2 s) und Flug (alle 10 s, schaltet sich im Flugzeug selbst ein). Zeit- und Entfernungsabstände sind je Modus einstellbar.
 - **Höhenmesser:** Höhe über dem Meer aus GPS und Barometer, an bekannten Punkten kalibrierbar.
 - **Live-Anzeige:** Koordinaten, Genauigkeit, Satelliten, Tempo und GPS-Zeit zum Abgleich der Kamerauhr.
 - **Auswertung pro Tag:** Strecke, Zeit in Bewegung, Tempo, Auf- und Abstieg, Höhenprofil.
@@ -47,7 +47,7 @@ Die Tracks liegen nur auf deinem Handy und verlassen es nur, wenn du sie teilst 
 
 FotoTagLog is a small, battery-friendly GPS logger for Android 9 and later. It records your location in the background and writes one GPX file per day, so you can geotag photos from any camera.
 
-- Three recording modes: photo, hiking, sport, each with adjustable time and distance intervals
+- Four recording modes: photo, hiking, sport and flight (switches on automatically), each with adjustable time and distance intervals
 - Altimeter (above mean sea level) using GPS and barometer, with calibration
 - Live coordinates, accuracy, satellites, speed and GPS time
 - Daily statistics: distance, speed, elevation gain and elevation profile
