@@ -1,7 +1,7 @@
 {
-  "code": 21,
-  "name": "1.0.21",
+  "code": 23,
+  "name": "1.0.23",
   "apk": "FotoTagLog.apk",
-  "sha256": "23fba691771e92bef83e8ebf880e90f8caa81792a82afb3ec1f791bf5ab6a3cd",
-  "notes": "Neuer Modus Flug: schaltet sich bei laufender Aufzeichnung im Flugzeug selbst ein und nach der Landung wieder aus. Die Höhe kommt dann nur vom GPS.\n\nHinweis, wenn eine Höhenkalibrierung durch einen Flug verloren geht."
+  "sha256": "af47db791278d440a143f3b943a78281759685bf34c51c1eaa602750d88a1087",
+  "notes": "Der Aufnahmeknopf zeigt jetzt, wie lange die Aufzeichnung schon läuft."
 }
